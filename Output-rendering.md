@@ -27,8 +27,9 @@ To do: To test and compare.
 
 ## More explorations (to be sorted)
 
-* [Antora](https://antora.org/) solves the problem of writing `AsciiDoc` distributed over multiple repositories by introducing a component concept and providing a generator that merges the multiple sources automatically
-* Jekyll, Hugo, etc.
+> [Antora](https://antora.org/) solves the problem of writing `AsciiDoc` distributed over multiple repositories by introducing a component concept and providing a generator that merges the multiple sources automatically.
+
+We might not end up using Antora for this paper, but worth studying some ideas from it, especially because Antora is apparently written by Dan Allen who also started the Ruby-based Asciidoctor (if Anthony is not mistaken).
 
 Links (To be sorted)
 
@@ -40,3 +41,11 @@ Links (To be sorted)
 * [Get Hugo to render (nice) Asciidocs | Andreas' Blog](https://blog.anoff.io/2019-02-17-hugo-render-asciidoc/)
 * [Converting existing AsciiDoc into an Antora project | Andreas' Blog](https://blog.anoff.io/2019-02-15-antora-first-steps/)
 * [arc42 - arc42](https://arc42.org/)
+
+More Antora stuff:
+
+* [asciidoc-docs/docs/modules/directives/pages at main · asciidoctor/asciidoc-docs](https://github.com/asciidoctor/asciidoc-docs/tree/main/docs/modules/directives/pages)
+* [docs.asciidoctor.org/antora-playbook.yml at main · asciidoctor/docs.asciidoctor.org](https://github.com/asciidoctor/docs.asciidoctor.org/blob/main/antora-playbook.yml)
+* [Documentation as code (explained to my dad) by Hubert Sablonnière - YouTube](https://www.youtube.com/watch?v=ggBv_pZDu0c)
+* [Slice & Dice your Monolith with Domain Driven Design by Edson Yanaga - YouTube](https://www.youtube.com/watch?v=TYgHtZhS1jI)
+* [Hands on - Multi-repository docs with Antora - YouTube](https://www.youtube.com/watch?v=7DfZK6Ijk0I)
