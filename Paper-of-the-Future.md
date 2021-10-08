@@ -5,3 +5,4 @@ Anthony wondered who coined the term "Paper of the Future", and wanted to find p
 * [The Paper of the Future - Scientific American](https://www.scientificamerican.com/article/the-paper-of-the-future/)
 * [Envisioning the scientific paper of the future](https://www.facetsjournal.com/doi/10.1139/facets-2019-0012)
 * [The "Paper" of the Future](https://www.authorea.com/users/23/articles/8762-the-paper-of-the-future)
+* [Demonstration of the (First) 3D PDF Published in the Journal "Nature" - YouTube](https://www.youtube.com/watch?v=AEuCA22Eq1s)
